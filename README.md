@@ -11,4 +11,4 @@
 @@ 404: Comfort zone not found @@
 + Based in Santa Catarina, Brazil
 - Running v31.0 (powered by coffee & curiosity)
-! Fullstack Dev | Cybersecurity enthusiast
+! Fullstack Dev | QA & Cybersecurity enthusiast
