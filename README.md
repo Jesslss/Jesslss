@@ -5,7 +5,7 @@
         <img src="./personagem-retro.png.png" alt="Pixel Art Avatar" width="240" />
       </td>
       <td width="60%" valign="middle" align="left">
-        <p>Hi, I'm <strong>Jess</strong></p>
+        <p>Hi, I'm <strong>Jess :)</strong></p>
 
 ```diff
 @@ 404: Comfort zone not found @@
