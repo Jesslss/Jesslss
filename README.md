@@ -13,3 +13,16 @@
 - Running v31.0 (powered by coffee & curiosity)
 ! Fullstack Dev | Cybersecurity enthusiast
 ! QA mode: breaking things before users do
+```
+
+      
+  </table>
+</div>
+
+### Tools and Technologies
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,linux,docker,mysql,java,python,js,ts,css,html,php,c#" />
+  </a>
+</p>
