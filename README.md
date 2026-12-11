@@ -5,24 +5,24 @@
         <img src="./personagem-retro.png.png" alt="Pixel Art Avatar" width="240" />
       </td>
       <td width="60%" valign="middle" align="left">
-        <p>Hi, I'm <strong>Jess :)</strong></p>
+        <p>Oie, sou a <strong>Jess :)</strong></p>
 
 ```diff
-@@ 404: Comfort zone not found @@
-+ Based in Santa Catarina, Brazil
-- Running v31.0 (powered by coffee & curiosity)
-! Fullstack Dev | Cybersecurity enthusiast
-! QA mode: breaking things before users do
+@@ 404: Zona de conforto não encontrada @@
++ Diretamente de Santa Catarina, Brasil
+- Rodando na v31.0 (movida a café e curiosidade)
+! Dev Fullstack | Entusiasta de Cibersegurança
+! QA mode: QAzando por aí (e quebrando coisas antes dos usuários)
 ```
 
       
   </table>
 </div>
 
-### Tools and Technologies
+### Ferramentas e Tecnologias
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,linux,docker,mysql,java,python,js,ts,css,html,php,c#" />
+    <img src="https://skillicons.dev/icons?i=git,github,postman,kali,bash,powershell,cloudflare,linux,docker,mysql,java,python,js,ts,c#" />
   </a>
 </p>
